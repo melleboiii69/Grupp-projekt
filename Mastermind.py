@@ -51,7 +51,9 @@ if niva == "1" or  niva == "lätt":
     for i in range (12, 0, -1):
         
         player_gissning = input(f"Du valde den lätta nivån. dags att gissa koden! Du har {attempts_lätt} försök på dig att gissa koden. Lycka till!\n drag#        drag       feedback\n------------------------------------\n{attempts_lätt}: ")
+        player_gissning = list(map(int, player_gissning))#fixar så att funktionen för rättningen kan rätta gissningen
         print(f"{rättning_lätt(player_gissning, random_kod_lätt)}")
+        
 
 
 
