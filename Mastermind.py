@@ -1,31 +1,16 @@
 import random
 
 def rättning_lätt(player_gissning, random_kod_lätt):
+    feedback = ""
     for i in range(4):
         if player_gissning[i] == random_kod_lätt[i]:
-            print("✔")
-        elif player_gissning[i] != random_kod_lätt[i]:
-            print("□")
-    return rättning_lätt
+            feedback += "✔"
+    for i in range(4):
+        if player_gissning[i] != random_kod_lätt[i] and player_gissning[i] in random_kod_lätt:
+            feedback += "□"
+            
+    return feedback
 
-#def rättning_lätt(player_gissning, random_kod_lätt):
-    #i=0
-    #feedback=""
-    #remaining=[]
-    #for bokstav in player_gissning:
-        #remaining.append(bokstav)
-    #while i <= 4:
-        #if player_gissning[i] == random_kod_lätt[i]:
-            #feedback+="✔"
-            #remaining.remove(player_gissning[i])
-        #elif player_gissning[i] != random_kod_lätt[i]:
-            #feedback+="□"
-            #remaining.remove(player_gissning[i])
-        #elif player_gissning[i] not in random_kod_lätt:
-           # feedback+=""
-            #remaining.remove(player_gissning[i])
-        #i += 1
-    #return feedback
 
 
 
@@ -63,11 +48,14 @@ print("2. Svår")
 
 niva = input("Välj en svårighetsgrad: ")
 if niva == "1" or  niva == "lätt":
-    for i in range (attempts_lätt, 0, -1):
+    for i in range (12, 0, -1):
         
-        player_gissning = input(f"Du valde den lätta nivån. dags att gissa koden! Du har {attempts_lätt} försök på dig att gissa koden. Lycka till!\n drag#        drag       feedback\n------------------------------------\n{attempts_lätt-i}: ")
+        player_gissning = input(f"Du valde den lätta nivån. dags att gissa koden! Du har {attempts_lätt} försök på dig att gissa koden. Lycka till!\n drag#        drag       feedback\n------------------------------------\n{attempts_lätt}: ")
         print(f"{rättning_lätt(player_gissning, random_kod_lätt)}")
-        x=x-1
+
+
+
+        
 
 
 
