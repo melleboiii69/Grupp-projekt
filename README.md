@@ -15,4 +15,4 @@ log5 (2026-11-25): vi fixade till mastermind lite men den är inte bra. tydligen
 
 log6 (2026-11-26): Vi har i princip börjat om på mastermind spelet genom att skapa funktioner för att förbättra koden från en massa ifsattser. 
 
-log7 (2026-12-02): jag fixade funktionen i mastermind så att den är korrekt. Men i praktiken fungerar den inte för att koden är en lista och ens gissning är en int om jag inte har fel.
+log7 (2026-12-02): jag fixade funktionen i mastermind så att den är korrekt. Men i praktiken fungerar den inte för att koden är en lista och ens gissning är en str om jag inte har fel.
