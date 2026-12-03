@@ -10,7 +10,7 @@ while True:
     print("Ordet är " + str(mängden_bokstäver) + " bokstäver långt.\n" + "----------------------")
     gissning = input("Gissa en bokstav: ")
     list_of_wrong_letters = []
-    erikärbäst = 9
+    max_fel = 9
     antal_gissningar = 1000
     gissade_bokstäver = ["*"] * len(ord)
     fel = 0
@@ -33,7 +33,7 @@ while True:
             print("Du har:" + " " + str(9-fel) + " st felgissningar kvar.\n" + "----------------------")
             print("Felaktiga bokstäver: " + ", ".join(list_of_wrong_letters)+ "\n" + "----------------------")
             print("Ordet: " + " ".join(gissade_bokstäver))
-        if fel == erikärbäst:
+        if fel == max_fel:
             print("Tyvärr, du har förlorat! Ordet var: " + ord)
             break
         gissning = input("Gissa en bokstav: ")
