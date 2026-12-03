@@ -17,7 +17,7 @@ while True:
     for i in range(antal_gissningar):
 
         while len(gissning) != 1 or not gissning.isalpha():
-            print("Du får bara gissa en bokstav åt gången. Försök igen.\n" + "----------------------")
+            print("Du får bara varken gissa fler än två bokstäver, nummer eller specialtecken. Försök igen.\n" + "----------------------")
             gissning = input("Gissa en bokstav: ")
 
         if gissning in list_of_wrong_letters:
