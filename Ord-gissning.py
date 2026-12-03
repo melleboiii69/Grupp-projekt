@@ -18,7 +18,7 @@ while True:
         if gissning in list_of_wrong_letters:
             print("Du har redan gissat den bokstaven. Försök igen.\n" + "----------------------")
 
-        if gissning in gissade_bokstäver:
+        elif gissning in gissade_bokstäver:
             print("Du har redan gissat den bokstaven. Försök igen.\n" + "----------------------")
 
         elif gissning in ord:
