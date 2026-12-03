@@ -15,6 +15,11 @@ while True:
     gissade_bokstäver = ["*"] * len(ord)
     fel = 0
     for i in range(antal_gissningar):
+
+        while len(gissning) != 1 or not gissning.isalpha():
+            print("Du får bara gissa en bokstav åt gången. Försök igen.\n" + "----------------------")
+            gissning = input("Gissa en bokstav: ")
+
         if gissning in list_of_wrong_letters:
             print("Du har redan gissat den bokstaven. Försök igen.\n" + "----------------------")
 
